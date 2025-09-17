@@ -1,0 +1,89 @@
+.primary-color{
+    color: blue
+}
+
+.header {
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+}
+
+nav {
+    text-align: right;
+    margin-left: 20px;
+    flex-grow: 1;
+    padding-top: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+    padding: 5px;
+}
+
+nav a:hover {
+    background-color: #000f00;
+    color: white;
+    border-radius: 5px;
+}
+
+.searchBar {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-left: 15px;
+    width: 300px;
+}
+
+.logo {
+    width: 40px;
+    padding: 0 20px;
+}
+
+.restaurants {
+    width: 200px;
+    border: 1px solid #f08b08;
+}
+
+.restaurant-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.restaurants .content {
+    padding: 10px;
+}
+
+.restaurants .content h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.restaurants .content .rating {
+    background-color: green;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+.restaurants .content .cuisines {
+    color: #fff;
+    background-color: #f08b08;
+    font-size: 0.9em;
+    border-radius: 5px;
+    padding: 2px 5px;
+}
+
+.restaurants .content .short_address {
+    color: gray;
+    font-size: 1.1em;
+}
+
+
+
