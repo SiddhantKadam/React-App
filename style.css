@@ -16,14 +16,14 @@ nav {
     padding-top: 10px;
 }
 
-nav a {
+nav .link {
     margin: 0 10px;
     text-decoration: none;
     color: black;
     padding: 5px;
 }
 
-nav a:hover {
+nav .link:hover {
     background-color: #000f00;
     color: white;
     border-radius: 5px;
@@ -83,6 +83,28 @@ nav a:hover {
 .restaurants .content .short_address {
     color: gray;
     font-size: 1.1em;
+}
+
+.display-flex {
+    display: flex;
+    margin: 25px 0 10px 60px;
+}
+
+.filter-btn {
+    color: white;
+    padding: 5px 10px;
+    text-transform: capitalize;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.high-rating {
+    background-color: green;
+}
+
+.low-rating {
+    background-color: #000;
 }
 
 
